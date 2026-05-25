@@ -1,0 +1,14 @@
+# Sample dataset configuration for YOLO26 validation/testing
+
+path: ./data
+train: sample
+val: sample
+test: sample
+
+names:
+  0: person
+  1: bicycle
+  2: car
+  3: motorcycle
+  4: airplane
+  5: bus

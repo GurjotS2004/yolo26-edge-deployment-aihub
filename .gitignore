@@ -1,0 +1,42 @@
+# Python environments
+gurjot_env/
+venv/
+.env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# macOS
+.DS_Store
+
+# IDE files
+.vscode/
+.idea/
+
+# YOLO outputs
+runs/
+outputs/predict*/
+outputs/temp/
+
+# Logs
+*.log
+
+# Large videos
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Temporary files
+tmp/
+temp/
+
+# Keep model files optional
+# Uncomment these if GitHub file size becomes an issue
+# models/*.pt
+# models/*.onnx
+# models/*.mlpackage/
